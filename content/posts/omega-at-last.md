@@ -16,3 +16,9 @@ I've been collecting bits and pieces since last year. The computer PCBs were kin
 ![And here we go](https://i.postimg.cc/nh39TKhM/20261006-141842.jpg)
 
 Be mindful of the cabling, for some reason something was being shorted when I completed the assembly and the MSX spat some characters on screen. I carefully re-placed everything again slowly and testing at each step and in the end everything ran and I was able to play Arkanoid on it.
+
+Here a few links for the things I used (I am not posting direct links to AliExpress and/or Ebay though) :
+[Thingiverse enclosure](https://www.thingiverse.com/thing:4686651)
+[Omega MSX](https://github.com/skiselev/omega)
+[Omega Memory Expansion](https://github.com/msx-solis/o4Mega_v3.2)
+[Msx PicoVerse](https://github.com/cristianoag/msx-picoverse-public)
